@@ -33,3 +33,7 @@ func (c *Conn) Write(b []byte) (n int, err error) {
 	}
 	return n, err
 }
+
+func (c *Conn) Upstream() any {
+	return c.Conn
+}
